@@ -39,7 +39,7 @@ export function Features() {
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
         <div className="text-center mb-16">
           <div className="inline-block bg-pink-100 text-pink-600 px-4 py-2 rounded-full mb-4 text-sm">
-            Warum CleanTech Pro?
+            Warum Cleantech?
           </div>
           <h2 className="text-4xl lg:text-5xl text-gray-900 mb-4">
             Ihre Vorteile
